@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Proposal for Sarah",
+  "description": "An unforgettable, cinematic, interactive marriage proposal website created by Noman for Sarah with 3D diamond ring, floating rose petals, music, and wedding planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
